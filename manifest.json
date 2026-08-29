@@ -1,0 +1,9 @@
+{
+  "name": "Data Mastery — Flashcards de Dados",
+  "short_name": "Data Mastery",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0b1220",
+  "description": "Flashcards offline para estudo de Dados, Analytics, SQL, Excel, Power BI, Estatística, Machine Learning e Engenharia de Dados."
+}
